@@ -3,6 +3,7 @@
 **User guide**
 - [Installation](Installation)
 - [Configuration](Configuration)
+- [Web config](Web-Config)
 - [Game sources](Game-Sources)
 - [Home server](Home-Server)
 - [Covers and art](Covers-and-Art)
@@ -25,6 +26,7 @@
 - [Inicio](Home-es)
 - [Instalación](Installation-es)
 - [Configuración](Configuration-es)
+- [Configuración web](Web-Config-es)
 - [Orígenes de juegos](Game-Sources-es)
 - [Servidor de casa](Home-Server-es)
 - [Portadas y arte](Covers-and-Art-es)
@@ -43,6 +45,7 @@
 - [Início](Home-pt)
 - [Instalação](Installation-pt)
 - [Configuração](Configuration-pt)
+- [Configuração web](Web-Config-pt)
 - [Origens de jogos](Game-Sources-pt)
 - [Servidor da casa](Home-Server-pt)
 - [Capas e arte](Covers-and-Art-pt)

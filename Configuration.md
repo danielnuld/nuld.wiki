@@ -5,7 +5,8 @@
 NULD's settings live in `nuld/config.ini` on the device NULD starts from (`mass0:/nuld/config.ini`, or the MMCE's
 SD card). It is written on the first boot from a commented template in
 [`src/config.c`](https://github.com/danielnuld/nuld/blob/master/src/config.c), and read at boot. The
-[setup wizard](Installation#first-boot) (START) edits the main keys for you.
+[setup wizard](Installation#first-boot) (START) edits the main keys for you, and its PHONE tab lets a phone or PC
+edit them all: see [Web config](Web-Config).
 
 The keys are in Spanish in every language. The comments follow `[ui] idioma`: when you change the language, a file
 NULD wrote is rewritten in the new language with every value kept. A file you wrote from scratch is left alone.
@@ -16,7 +17,7 @@ Lines starting with `;` are comments.
 | Button | What it does |
 |---|---|
 | Left / right (up / down in grid and list) | Move through the library. In the list, left / right jump 8 rows |
-| L1 / R1 | Filter: all, PS2, PS1, apps (filters with nothing in them are skipped) |
+| L1 / R1 | Filter: all, favourites, PS2, PS1, apps (filters with nothing in them are skipped) |
 | Square | Change view: carousel, grid, list (remembered in `nuld/estado.ini`) |
 | Triangle | Per-game options (PS2 games) |
 | Circle | The game's achievements, when it has a set |

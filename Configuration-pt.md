@@ -5,7 +5,8 @@
 As opções do NULD ficam em `nuld/config.ini`, no dispositivo de onde o NULD inicia (`mass0:/nuld/config.ini`, ou o
 cartão SD do MMCE). O arquivo é gravado na primeira inicialização a partir de um modelo comentado em
 [`src/config.c`](https://github.com/danielnuld/nuld/blob/master/src/config.c), e lido ao iniciar. O
-[assistente de configuração](Installation-pt#primeira-inicialização) (START) edita as chaves principais para você.
+[assistente de configuração](Installation-pt#primeira-inicialização) (START) edita as chaves principais para você, e a aba CELULAR
+deixa um celular ou PC editar todas: veja [Configuração web](Web-Config-pt).
 
 As chaves ficam em espanhol em todos os idiomas. Os comentários seguem `[ui] idioma`: quando você muda o idioma, um
 arquivo que o NULD gravou é reescrito no novo idioma, com todos os valores mantidos. Um arquivo que você escreveu do
@@ -16,7 +17,7 @@ zero não é alterado. As linhas que começam com `;` são comentários.
 | Botão | O que faz |
 |---|---|
 | Esquerda / direita (cima / baixo na grade e na lista) | Percorrem a biblioteca. Na lista, esquerda / direita pulam 8 linhas |
-| L1 / R1 | Filtro: tudo, PS2, PS1, apps (filtros sem nada são pulados) |
+| L1 / R1 | Filtro: tudo, favoritos, PS2, PS1, apps (filtros sem nada são pulados) |
 | Quadrado | Muda a vista: carrossel, grade, lista (lembrada em `nuld/estado.ini`) |
 | Triângulo | Opções por jogo (jogos de PS2) |
 | Círculo | As conquistas do jogo, quando ele tem um conjunto |
